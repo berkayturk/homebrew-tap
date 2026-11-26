@@ -1,8 +1,8 @@
 class AppstorePrecheck < Formula
   desc "Read-only iOS App Store pre-submission scan with a GREEN/YELLOW/RED verdict"
   homepage "https://github.com/berkayturk/appstore-precheck"
-  url "https://registry.npmjs.org/appstore-precheck/-/appstore-precheck-1.21.0.tgz"
-  sha256 "a8c7533ceca33fde3f877b742c6675521dc4a96d9a36a89dd940b770e006d0a0"
+  url "https://registry.npmjs.org/appstore-precheck/-/appstore-precheck-1.23.0.tgz"
+  sha256 "8264feb33d6886e9893d9ca8e7e80b878cc976d3504de2e7684f255a06dc2766"
   license "MIT"
 
   depends_on "node"
